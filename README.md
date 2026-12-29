@@ -4,10 +4,12 @@
  ██████╗  ██████╗ ██╗  ██╗ █████╗ ███╗   ██╗    ██████╗  █████╗ ████████╗██╗██╗     
  ██╔══██╗██╔═══██╗██║  ██║██╔══██╗████╗  ██║    ██╔══██╗██╔══██╗╚══██╔══╝██║██║     
  ██████╔╝██║   ██║███████║███████║██╔██╗ ██║    ██████╔╝███████║   ██║   ██║██║     
- ██╔══██╗██║   ██║██╔══██║██╔══██║██║╚██╗██║    ██╔═══╝ ██╔══██║   ██║   ██║██║     
+ ██╔══██╗██║   ██║██╔══██║██╔══██╗██║╚██╗██║    ██╔═══╝ ██╔══██╗   ██║   ██║██║     
  ██║  ██║╚██████╔╝██║  ██║██║  ██║██║ ╚████║    ██║     ██║  ██║   ██║   ██║███████╗
  ╚═╝  ╚═╝ ╚═════╝  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝╚══════╝
 ```
+
+<h1>AI/ML Engineer · LLMs · Transformers</h1>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=AI%2FML+%7C+LLMs+%7C+Transformers%3BData+Science+%7C+Modeling+%7C+Analytics%3BComputer+Vision+%7C+OpenCV+%7C+MediaPipe%3BWebDev+%7C+SaaS+%7C+Production+Apps)](https://git.io/typing-svg)
 
@@ -77,11 +79,11 @@ class RohanPatil:
 
 ### 1. AI / ML / LLMs / Transformers
 
+- [R1GPT](https://github.com/rohansachinpatil/R1GPT) — GPT-style Transformer language model built from scratch in PyTorch · [Live](https://r1gpt-delta.vercel.app)
 - [StudyRAG](https://github.com/rohansachinpatil/StudyRAG) — RAG study assistant for learning materials · [Live](https://study-rag-silk.vercel.app)
-- [R1GPT](https://github.com/rohansachinpatil/R1GPT) — GPT-style Transformer language model built from scratch in PyTorch
+- [Pong Q-Learning](https://github.com/rohansachinpatil/Pong-Q-Learning-RL-Experiment) — tabular reinforcement learning explained from scratch · [Live](https://pong-q-learning-rl-experiment.vercel.app)
 - [AI Chatbot](https://github.com/rohansachinpatil/ai-chatbot) — Mistral-powered chatbot with FastAPI · [Live](https://ai-chatbot-phi-one.vercel.app)
 - [Movie Info Extractor](https://github.com/rohansachinpatil/movie-info-extractor) — AI-assisted extraction of structured film metadata · [Live](https://movie-info-extractor.vercel.app)
-- [Pong Q-Learning](https://github.com/rohansachinpatil/Pong-Q-Learning-RL-Experiment) — tabular reinforcement learning explained from scratch · [Live](https://pong-q-learning-rl-experiment.vercel.app)
 - [Multi-Agent AI Research System](https://github.com/rohansachinpatil/multi_agent_ai_research_system) · [ArcMind AI](https://github.com/rohansachinpatil/arcmindAI) · [ClickBit](https://github.com/rohansachinpatil/ClickBit)
 - [Spam Detector](https://github.com/rohansachinpatil/spam-detector) — deep-learning email classification
 - [Gemma](https://github.com/rohansachinpatil/gemma), [Gemini CLI](https://github.com/rohansachinpatil/gemini-cli), and [OpenClaw](https://github.com/rohansachinpatil/openclaw) — open-source repositories and contributions
@@ -103,6 +105,7 @@ class RohanPatil:
 
 ### 4. WebDev / SaaS + Client and Business Sites
 
+- [AutoShare](https://github.com/rohansachinpatil/AutoShare) — ridesharing and mobility platform · [Live](https://autoshare-two.vercel.app)
 - [Toolkit99](https://github.com/rohansachinpatil/toolkit99) — utility hub · [Live](https://toolkit99.vercel.app)
 - [ok cool.](https://github.com/rohansachinpatil/okcool.) — marketing studio · [Live](https://okcool.vercel.app)
 - [Cake Homemade](https://github.com/rohansachinpatil/cakehomemade) · [Live](https://cakehomemade.vercel.app)  |  [Precious Pearls](https://github.com/rohansachinpatil/preciouspearls) · [Live](https://preciouspearls.vercel.app)
@@ -118,7 +121,7 @@ class RohanPatil:
 - [Curio](https://github.com/rohansachinpatil/curio.) · [DevShell](https://github.com/rohansachinpatil/DevShell) · [TEC Website](https://github.com/rohansachinpatil/tec) · [Personal Portfolio](https://github.com/rohansachinpatil/portfolio)
 - [HACK::MET 2026](https://github.com/rohansachinpatil/hackmet-2026) · [Live](https://hackmet-2026.vercel.app)  |  [TEDxMET Speaker Nominations](https://github.com/rohansachinpatil/TEDxMETNashikSpeakerNomination) · [Live](https://tedx-speaker-nomination.vercel.app)
 - [Nashik Fresh](https://github.com/rohansachinpatil/nashik-fresh) — farm-to-home grape storefront · [Live](https://nashikfresh.netlify.app)
-- [AutoShare](https://github.com/rohansachinpatil/AutoShare) and [Fixed Your Itch](https://github.com/rohansachinpatil/fixed-your-itch) — no production link added per current deployment notes
+- [Fixed Your Itch](https://github.com/rohansachinpatil/fixed-your-itch) — a gamified platform to track itch and share effective solutions
 
 ---
 
