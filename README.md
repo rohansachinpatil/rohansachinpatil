@@ -4,12 +4,12 @@
  ██████╗  ██████╗ ██╗  ██╗ █████╗ ███╗   ██╗    ██████╗  █████╗ ████████╗██╗██╗     
  ██╔══██╗██╔═══██╗██║  ██║██╔══██╗████╗  ██║    ██╔══██╗██╔══██╗╚══██╔══╝██║██║     
  ██████╔╝██║   ██║███████║███████║██╔██╗ ██║    ██████╔╝███████║   ██║   ██║██║     
- ██╔══██╗██║   ██║██╔══██║██╔══██║██║╚██╗██║    ██╔═══╝ ██╔══██║   ██║   ██║██║     
+ ██╔══██╗██║   ██║██╔██╗ ██╔══██║██║╚██╗██║    ██╔═══╝ ██╔══██║   ██║   ██║██║     
  ██║  ██║╚██████╔╝██║  ██║██║  ██║██║ ╚████║    ██║     ██║  ██║   ██║   ██║███████╗
- ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝╚══════╝
+ ╚═╝  ╚═╝ ╚═════╝  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝╚══════╝
 ```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Python+%7C+ML+%7C+DL+%7C+LLMs+%7C+Computer+Vision;Open+Source+%E2%86%92+Mozilla+%C2%B7+Google+DeepMind+%C2%B7+Gemini+CLI;FastAPI+%7C+Streamlit+%7C+Transformers+%7C+RAG;Building+systems+that+learn%2C+see%2C+and+reason)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=AI%2FML+%7C+LLMs+%7C+Transformers%3BData+Science+%7C+Modeling+%7C+Analytics%3BComputer+Vision+%7C+OpenCV+%7C+MediaPipe%3BWebDev+%7C+SaaS+%7C+Production+Apps)](https://git.io/typing-svg)
 
 </div>
 
@@ -75,13 +75,50 @@ class RohanPatil:
 
 ## 🛠️ Projects
 
-| # | Project | Stack | TL;DR |
-|---|---------|-------|-------|
-| 01 | **Gesture-Controlled Hill Climb** | `OpenCV` `MediaPipe` `PyAutoGUI` | Real-time hand landmark → keypress. Zero hardware. |
-| 02 | **Multi-Agent AI Research System** | `Python` `LLMs` `Agent Frameworks` | Collaborative AI agents for automated research |
-| 03 | **Spam Detector** | `Scikit-learn` `NLP` `TF-IDF` | Full ML pipeline: data → features → model → prediction |
-| 04 | **House Price Predictor** | `Pandas` `Regression` `EDA` | Feature engineering + regression from scratch |
-| 05 | **HackMET 2026 Site** | `JavaScript` `Frontend` | Production site — 500+ participants, ₹5L prize pool |
+### 1. AI / ML / LLMs / Transformers
+
+- [StudyRAG](https://github.com/rohansachinpatil/StudyRAG) — RAG study assistant for learning materials · [Live](https://study-rag-silk.vercel.app)
+- [R1GPT](https://github.com/rohansachinpatil/R1GPT) — GPT-style Transformer language model built from scratch in PyTorch
+- [AI Chatbot](https://github.com/rohansachinpatil/ai-chatbot) — Mistral-powered chatbot with FastAPI · [Live](https://ai-chatbot-phi-one.vercel.app)
+- [Movie Info Extractor](https://github.com/rohansachinpatil/movie-info-extractor) — AI-assisted extraction of structured film metadata · [Live](https://movie-info-extractor.vercel.app)
+- [Pong Q-Learning](https://github.com/rohansachinpatil/Pong-Q-Learning-RL-Experiment) — tabular reinforcement learning explained from scratch · [Live](https://pong-q-learning-rl-experiment.vercel.app)
+- [Multi-Agent AI Research System](https://github.com/rohansachinpatil/multi_agent_ai_research_system) · [ArcMind AI](https://github.com/rohansachinpatil/arcmindAI) · [ClickBit](https://github.com/rohansachinpatil/ClickBit)
+- [Spam Detector](https://github.com/rohansachinpatil/spam-detector) — deep-learning email classification
+- [Gemma](https://github.com/rohansachinpatil/gemma), [Gemini CLI](https://github.com/rohansachinpatil/gemini-cli), and [OpenClaw](https://github.com/rohansachinpatil/openclaw) — open-source repositories and contributions
+- [Pathway](https://github.com/rohansachinpatil/pathway) and [LLM App templates](https://github.com/rohansachinpatil/llm-app) — real-time data, RAG, and LLM pipelines
+
+### 2. Data Science
+
+- [WASP-2 b Exoplanet Analysis](https://github.com/rohansachinpatil/nasa-exoplanet) — observational astronomy and transit data analysis
+- [House Price Prediction](https://github.com/rohansachinpatil/house_price_prediction) — end-to-end housing price modeling
+- [DeepWater Predictor](https://github.com/rohansachinpatil/DeepWater_Predictor) — neural-network plant watering predictions
+- [Introduction to Machine Learning with Python](https://github.com/rohansachinpatil/oreilly-intro-to-ml) — hands-on notebooks and exercises
+
+### 3. Computer Vision (CV)
+
+- [Football Analysis](https://github.com/rohansachinpatil/football_analysis) — YOLO-based video analysis
+- [Air Calculator](https://github.com/rohansachinpatil/air_calculator) — hand-tracked equation drawing and recognition
+- [Gesture-Controlled Chrome Dino](https://github.com/rohansachinpatil/dino_game_hand_gesture)
+- [Gesture-Controlled Hill Climb Racing](https://github.com/rohansachinpatil/hill_climbing_racing_hand_gesture)
+
+### 4. WebDev / SaaS + Client and Business Sites
+
+- [Toolkit99](https://github.com/rohansachinpatil/toolkit99) — utility hub · [Live](https://toolkit99.vercel.app)
+- [ok cool.](https://github.com/rohansachinpatil/okcool.) — marketing studio · [Live](https://okcool.vercel.app)
+- [Cake Homemade](https://github.com/rohansachinpatil/cakehomemade) · [Live](https://cakehomemade.vercel.app)  |  [Precious Pearls](https://github.com/rohansachinpatil/preciouspearls) · [Live](https://preciouspearls.vercel.app)
+- [Arch House](https://github.com/rohansachinpatil/ceramichouse) — architecture and interiors · [Live](https://ceramichouse-mauve.vercel.app)
+- [DesiSwaad](https://github.com/rohansachinpatil/desiswaad) — restaurant ordering · [Live](https://desiswaad-eight.vercel.app)
+- [Fintech UI Portfolio](https://github.com/rohansachinpatil/fintech) · [Live](https://fintech-livid-five.vercel.app)  |  [Ghar Pe](https://github.com/rohansachinpatil/houseparty) · [Live](https://houseparty-nine.vercel.app)
+- [MET Campus App](https://github.com/rohansachinpatil/met-campus-app) · [Live](https://met-inky.vercel.app)  |  [MET Digital Campus](https://github.com/rohansachinpatil/MET) · [Live](https://met-web-theta.vercel.app)
+- [BTech TY Study Workspace](https://github.com/rohansachinpatil/BTech-TY) · [Live](https://edu-five-xi.vercel.app)  |  [Grade 8 Study Notes](https://github.com/rohansachinpatil/school) · [Live](https://school-eta-wine.vercel.app)
+- [Royal Fitness World](https://github.com/rohansachinpatil/gym) · [Live](https://gym-brown-kappa-15.vercel.app)  |  [Quality Fitness Club](https://github.com/rohansachinpatil/quality-fitness.club) · [Live](https://quality-fitness-club.vercel.app)
+- [TEDxMET Nashik Recruitment](https://github.com/rohansachinpatil/TEDxMET-Nashik-Recruitment) · [Live](https://te-dx-met-nashik-recruitment.vercel.app)
+- [Kaustubh Stock App](https://github.com/okcooldot/kaustubhstockapp) · [Live](https://kaustubhstockapp.vercel.app)  |  [Kaustubh Enterprises](https://github.com/okcooldot/kaustubhenterprises) · [Live](https://kaustubhenterprises.vercel.app)
+- [Digital Interior Catalog](https://github.com/okcooldot/digi-catalog-interior) · [Live](https://ok-cool-catalog-demo.vercel.app)
+- [Curio](https://github.com/rohansachinpatil/curio.) · [DevShell](https://github.com/rohansachinpatil/DevShell) · [TEC Website](https://github.com/rohansachinpatil/tec) · [Personal Portfolio](https://github.com/rohansachinpatil/portfolio)
+- [HACK::MET 2026](https://github.com/rohansachinpatil/hackmet-2026) · [Live](https://hackmet-2026.vercel.app)  |  [TEDxMET Speaker Nominations](https://github.com/rohansachinpatil/TEDxMETNashikSpeakerNomination) · [Live](https://tedx-speaker-nomination.vercel.app)
+- [Nashik Fresh](https://github.com/rohansachinpatil/nashik-fresh) — farm-to-home grape storefront · [Live](https://nashikfresh.netlify.app)
+- [AutoShare](https://github.com/rohansachinpatil/AutoShare) and [Fixed Your Itch](https://github.com/rohansachinpatil/fixed-your-itch) — no production link added per current deployment notes
 
 ---
 
@@ -114,10 +151,10 @@ class RohanPatil:
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![Stats](https://github-readme-stats.vercel.app/api?username=rohansachinpatil&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
+![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rohansachinpatil&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com?user=rohansachinpatil&theme=tokyonight&hide_border=true)
 
 </div>
 
